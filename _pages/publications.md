@@ -26,7 +26,7 @@ hk_next_title: "CV"
 </section>
 {% endif %}
 
-{% assign years = "2026,2025,2024,2023,2022,2021,2020" | split: "," %}
+{% assign years = "2027,2026,2025,2024,2023,2022,2021,2020" | split: "," %}
 {% for year in years %}
   {% assign year_num = year | plus: 0 %}
   {% assign year_pubs = site.data.publications | where: "year", year_num %}

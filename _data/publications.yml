@@ -1,8 +1,8 @@
 - title: "ArtECulture: Benchmarking Culture-Conditioned Visual Emotion Understanding in Multimodal Large Language Models"
   authors: "<strong>Xiaolin Chen</strong>, Xuemeng Song, Wenhao Shi, Xianjing Han, Mong-Li Lee, and Wynne Hsu"
-  year: 2026
-  type: "preprint"
-  venue: "arXiv 2026"
+  year: 2027
+  type: "conference"
+  venue: "AAAI 2027"
   paper: "https://arxiv.org/abs/2608.03358"
 
 - title: "Dual Knowledge-Enhanced Two-Stage Reasoner for Multimodal Dialog Systems"
