@@ -1,3 +1,10 @@
+- title: "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation"
+  authors: "Tianci Wu, <strong>Xiaolin Chen</strong>, Jinxin Guo, Han Liu, Yinwei Wei, Huaiwen Zhang, Mong-Li Lee, and Wynne Hsu"
+  year: 2026
+  type: "preprint"
+  venue: "arXiv 2026"
+  paper: "https://arxiv.org/abs/2612.16032"
+
 - title: "ArtECulture: Benchmarking Culture-Conditioned Visual Emotion Understanding in Multimodal Large Language Models"
   authors: "<strong>Xiaolin Chen</strong>, Xuemeng Song, Wenhao Shi, Xianjing Han, Mong-Li Lee, and Wynne Hsu"
   year: 2027
